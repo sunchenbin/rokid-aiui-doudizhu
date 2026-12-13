@@ -1,0 +1,8 @@
+{
+  "pages": ["pages/table/index"],
+  "permissions": ["RECORD_AUDIO"],
+  "window": {
+    "navigationBarTitleText": "声动牌桌 · 斗地主",
+    "backgroundColor": "#000000"
+  }
+}
